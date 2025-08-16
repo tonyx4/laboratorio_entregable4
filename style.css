@@ -172,3 +172,19 @@ th {
 td {
   padding: 10px;
 }
+@media screen and (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+  .leftcolumn, .rightcolumn {
+    flex: 100%;
+    padding: 10px;
+  }
+  .navbar {
+    flex-wrap: wrap;
+  }
+  .navbar a, .navbar .btn {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
